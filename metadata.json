@@ -1,0 +1,6 @@
+{
+  "name": "FutureQuest AI",
+  "description": "Explore before you choose — a beginner-friendly career and subject exploration guide for students after Class 10.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
